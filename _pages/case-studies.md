@@ -9,6 +9,11 @@ nav_order: 2
 A small archive of self-commissioned case studies on topics I found worth investigating.
 
 ---
+**ask Khabri: AI Agent for Personalised News Consumption** [<a href="https://github.com/dhruwanda/ask-khabri" target="_blank">code</a>] [<a href="https://ask-khabri.vercel.app/" target="_blank">app</a>] &nbsp;·&nbsp; *2026*
+
+Built a news agent that helps readers stay informed without endless scrolling. It balances reader preferences with editorial relevance, tracks developing stories, verifies claims and encourages critical inquiry. The underlying capabilities are designed to work across web, WhatsApp or other distribution channels.
+
+---
 **AI Agent for Business Performance Investigation** [<a href="https://github.com/dhruwanda/business-performance-agent" target="_blank">code</a>] &nbsp;·&nbsp; *2026*
 
 Built a conversational AI agent to investigate company performance from just a website and a question. It automates financial report discovery and processing, performs calculations, and searches source documents to explain trends and underlying business drivers. Additional tools for market research and news analysis coming soon.
